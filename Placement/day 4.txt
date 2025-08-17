@@ -1,0 +1,206 @@
+//1.To get the 2d array as input
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         int m=sc.nextInt();
+//         int a[][]=new int[n][m];
+//         for(int i=0;i<n;i++){
+//             for(int j=0;j<m;j++){
+//                 a[i][j]=sc.nextInt();
+//             }
+//         }
+//         for(int i=0;i<n;i++){
+//             for(int j=0;j<m;j++){
+//                 System.out.print(a[i][j]);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+//2.Maximum number in the column of 2d array
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         int a[][]=new int[n][n];
+//         for(int i=0;i<n;i++){
+//             for(int j=0;j<n;j++){
+//                 a[i][j]=sc.nextInt();
+//             }
+//         }
+//         for(int j=0;j<n;j++){
+//             int max=a[0][j];
+//             for(int i=1;i<n;i++){
+//                 if(max<a[i][j]){
+//                     max=a[i][j];
+//                 }
+//             }
+//             System.out.println(max);
+//         }
+//     }
+// }
+
+//3.sum of 2 way of diagonals in the array
+//  import java.util.*;
+//  public class Main{
+//      public static void main(String[] args){
+//          Scanner sc=new Scanner(System.in);
+//          int n=sc.nextInt();
+//          int a[][]=new int[n][n];
+//          for(int i=0;i<n;i++){
+//              for(int j=0;j<n;j++){
+//                  a[i][j]=sc.nextInt();
+//              }
+//          }
+//          int sum=0,sum1=0;
+//          for(int i=0;i<n;i++){
+//              for(int j=0;j<n;j++){
+//                  if(i==j){
+//                      sum=sum+a[i][j];
+//                  }
+//              }
+//          }
+//          System.out.print(sum+" ");
+//          for(int i=0;i<n;i++){
+//              for(int j=0;j<n;j++){
+//                  if((i+j)==(n-1)){
+//                      sum1=sum1+a[i][j];
+//                  }
+//              }
+//          }
+//          System.out.print(sum1);
+//      }
+//  }
+
+//4.to print 2d array in zigzag form even-straight,odd-reverse
+// import java.util.*;
+//   public class Main{
+//       public static void main(String[] args){
+//           Scanner sc=new Scanner(System.in);
+//           int n=sc.nextInt();
+//           int m=sc.nextInt();
+//           int a[][]=new int[n][m];
+//           for(int i=0;i<n;i++){
+//               for(int j=0;j<m;j++){
+//                   a[i][j]=sc.nextInt();
+//               }
+//           }
+//           for(int i=0;i<n;i++){
+//               if(i%2==0){
+//                   for(int j=0;j<m;j++){
+//                       System.out.print(a[i][j]+" ");
+//                   }
+//               }
+//               else{
+//                   for(int j=m-1;j>=0;j--){
+//                       System.out.print(a[i][j]+" ");
+//                   }
+//               }
+//           }
+//       }
+//   }
+  
+//5.Row sum and column sum
+// import java.util.*;
+//   public class Main{
+//       public static void main(String[] args){
+//           Scanner sc=new Scanner(System.in);
+//           int n=sc.nextInt();
+//           int a[][]=new int[n][n];
+//           for(int i=0;i<n;i++){
+//               for(int j=0;j<n;j++){
+//                   a[i][j]=sc.nextInt();
+//               }
+//           }
+//           System.out.print("Row sum:"+" ");
+//           for(int i=0;i<n;i++){
+//               int sum=0;
+//               for(int j=0;j<n;j++){
+//                   sum=sum+a[i][j];
+//               }
+//               System.out.print(sum+" ");
+//           }
+//           for(int j=0;j<n;j++){
+//               int sum1=0;
+//               for(int i=0;i<n;i++){
+//                   sum1=sum1+a[i][j];
+//               }
+//               System.out.print("Column sum:"+sum1+" ");
+//           }
+           
+//       }
+//   }
+
+//6.no of sorted rows in an 2d array
+// import java.util.*;
+// public class Main
+// {
+//     public static void main(String[] args) {
+//         Scanner sc=new Scanner(System.in);
+//         int n1=sc.nextInt();
+//         int n2=sc.nextInt();
+//         int a[][]=new int[n1][n2];
+//         for(int i=0;i<n1;i++)
+//         {
+//             for(int j=0;j<n2;j++)
+//             {
+//                 a[i][j]=sc.nextInt();
+//             }
+//         }
+//         int count=0;
+//         for(int i=0;i<n1;i++)
+//         {
+//             int min=a[i][0];           //i value will change
+//             for(int j=1;j<n2 ;j++)
+//             {
+//                 if(a[i][j]<=min)        // Unsorted count
+//                 {
+//                   count++;          
+//                   break;
+//                 }
+//             }
+//         }
+//         System.out.print(n1-count);
+//     }
+// }
+
+//7.check for upper triangular matrix
+// import java.util.*;
+//  public class Main
+//  {
+//      public static void main(String[] args) {
+//          Scanner sc=new Scanner(System.in);
+//          int flag=0,count=0;
+//          int n1=sc.nextInt();
+//          int n2=sc.nextInt();
+//          int a[][]=new int[n1][n2];
+//          for(int i=0;i<n1;i++)
+//          {
+//              for(int j=0;j<n2;j++)
+//              {
+//                  a[i][j]=sc.nextInt();
+//              }
+//          }
+//          for(int c=1;c<n2;c++)
+//          {
+//              for(int r=1;r<=n1;r++)
+//              {
+//                  if(a[r][c]==0){
+//                  count++;
+//              }}
+//              if(n1==count){
+//                  flag=1;
+//              }
+//          }
+//          if(flag==1){
+//              System.out.print("Upper triangular matrix");
+//          }
+//          else{
+//              System.out.print("Not a upper triangular matrix");
+//          }}
+//  }
+           

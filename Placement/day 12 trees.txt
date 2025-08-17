@@ -1,0 +1,58 @@
+//                             TREES
+// import java.io.*;
+// import java.util.*;
+// public class Solution {
+//     static class Node{
+//         int data;
+//         Node left,right;
+//         Node(int data){
+//             this.data=data;
+//             left=right=null;
+//         }
+//     }
+//         public static Node insertLevelOrder(Node root,int value){
+//             Node newNode=new Node(value);
+//             if(root==null){
+//                 return newNode;
+//             }
+//             Queue<Node> queue=new LinkedList<>();
+//             queue.add(root);
+//             while(!queue.isEmpty()){
+//                 Node temp=queue.poll();
+//                 if(temp.left==null){
+//                     temp.left=newNode;
+//                     break;
+//                 }else{
+//                     queue.add(temp.left);
+//                 }
+//                 if(temp.right==null){
+//                     temp.right=newNode;
+//                     break;
+//                 }else{
+//                     queue.add(temp.right);
+//                 }
+//             }
+//             return root;
+//         }
+//         public static void levelOrderTraversal(Node root){
+//             if(root==null) return;
+//             Queue<Node> queue=new LinkedList<>();
+//             queue.add(root);
+//             while(!queue.isEmpty()){
+//                 Node temp=queue.poll();
+//                 System.out.print(temp.data+" ");
+//                 if(temp.left!=null)queue.add(temp.left);
+//                 if(temp.right!=null)queue.add(temp.right);
+//             }
+//         }
+//         public static void main(String[] args){
+//             Scanner sc=new Scanner(System.in);
+//             int n=sc.nextInt();
+//             Node root=null;
+//             for(int i=0;i<n;i++){
+//                 int value=sc.nextInt();
+//                 root=insertLevelOrder(root,value);
+//             }levelOrderTraversal(root);
+//         }
+//     }
+    

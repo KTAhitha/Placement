@@ -1,0 +1,193 @@
+//1.LinkedList-to print the list from the middle element -Rabbit and turtle method(slow and fast)
+// import java.io.*;
+// import java.util.*;
+// class Node{
+//     int data;
+//     Node next;
+//     public Node(int data){
+//         this.data=data;
+//         this.next=null;
+//     }
+// }
+// public class Main{
+//     public static Node findMiddle(Node head){
+//         Node slow=head,fast=head;
+//         while((fast!=null)&&(fast.next!=null)){
+//             slow=slow.next;
+//             fast=fast.next.next;
+//         }
+//         return slow;
+//     }
+//     public static void printFromMiddle(Node middle){
+//         Node temp=middle;
+//         while(temp!=null){
+//             System.out.print(temp.data+" ");
+//             temp=temp.next;
+//         }
+//     }
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         Node head=null,tail=null;
+//         for(int i=0;i<n;i++){
+//             int value=sc.nextInt();
+//             Node newNode=new Node(value);
+//             if(head==null){
+//                 head=newNode;
+//                 tail=newNode;
+//             }else{
+//                 tail.next=newNode;
+//                 tail=newNode;
+//             }
+//         }
+//         Node middle=findMiddle(head);
+//         printFromMiddle(middle);
+//     }
+// }
+
+//2.Insert at the middle after getting the elements from the user 
+//insert at the end -to get all he elements ad store it 
+//insert at mid to add element in the given position
+// import java.io.*;
+// import java.util.*;
+// class Node{
+//     int data;
+//     Node next;
+//     public Node(int data){
+//         this.data=data;
+//         this.next=null;
+//     }
+// }
+// class LinkedList{
+//     Node head,tail;
+    
+//      public void insertAtEnd(int data){
+//         Node nn=new Node(data);
+//         if(head==null){
+//             head=nn;
+//             return;
+//         }
+//         Node current=head;
+//         while(current.next!=null){
+//             current=current.next;
+//         }
+//         current.next=nn;
+//     }
+//     public void insertAtMid(int data,int pos){
+//         Node nn=new Node(data);
+//         if(head==null){
+//             head=nn;
+//             tail=nn;
+//         }
+//         else if(pos==1)
+//         {
+//             nn.next=head;
+//             head=nn;
+//         }
+//         else
+//         {
+//             Node c=head,p=null;
+//             int count=1;
+//             while(pos!=count&&c!=null)
+//             {
+//                 p=c;
+//                 c=c.next;
+//                 count++;
+//             }
+//             nn.next=c;
+//             p.next=nn;
+//             if(nn.next==null)
+//             {
+//                 tail=nn;
+//             }
+                
+//         }
+        
+//     }
+// public void printList(){
+//     Node current=head;
+//     while(current!=null){
+//         System.out.print(current.data+" ");
+//         current=current.next;
+//     }
+// }
+// }
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         LinkedList l=new LinkedList();
+//         for(int i=0;i<n;i++)
+//         {
+//             int id=sc.nextInt();
+//             l.insertAtEnd(id);
+//         }
+//         int pos=sc.nextInt();
+//         int ele=sc.nextInt();
+//         l.insertAtMid(ele,pos);
+//         l.printList();
+//     }
+// }
+
+//3.Deleting the no of node in the front
+// import java.io.*;
+// import java.util.*;
+// class Node{
+//     int data;
+//     Node next;
+//     public Node(int data){
+//         this.data=data;
+//         this.next=null;
+//     }
+// }
+// class LinkedList{
+//     public Node head=null;
+//     public Node tail=null;
+//     public void insertAtEnd(int data){
+//         Node nn=new Node(data); 
+//         if(head==null){
+//             head=nn;
+//             return;
+//         }
+//     Node c=head;
+//     while(c.next!=null){
+//         c=c.next;
+//     }
+//     c.next=nn;
+// }
+//     public void delEle(int t){
+//         while(t>0){
+//         head=head.next;
+//             t--;
+//         }
+//     }
+//     public void display()
+// {
+//     Node i=head;
+//     while(i!=null)
+//     {
+//         System.out.print(i.data+" ");
+//         i=i.next;
+//     }
+// }
+// }
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         LinkedList l=new LinkedList();
+//         for(int i=0;i<n;i++){
+//             int id=sc.nextInt();
+//             l.insertAtEnd(id);
+//         }
+//         int t=sc.nextInt();
+//         if(t>=n){
+//             System.out.print("List is empty");
+//         }
+//         else{
+//         l.delEle(t);
+//         l.display();
+//     }}
+// }
+
+//same for deleting the back but we have to give the condition of deletion at the end

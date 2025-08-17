@@ -1,0 +1,101 @@
+//leetcode
+//1.Two sum(using hashmap)
+// class Solution {
+//     public int[] twoSum(int[] nums, int target) {
+//         HashMap<Integer, Integer> map = new HashMap<>();   //2,7   target->9
+//         // Loop through each element in the array 'nums'
+//         for (int i = 0; i < nums.length; i++) {
+//             int complement = target - nums[i];    //9-2=7    //9-7=2
+//             // Check if 'complement' exists in the map (means we found a pair that sums to 'target')
+//             if (map.containsKey(complement)) {  //2 is already present
+//                 // Return the indices of the two elements that add up to 'target'
+//                 return new int[] { map.get(complement), i };      //(2,7)
+//             } else {
+//                 // Store the current number and its index in the map
+//                 map.put(nums[i], i);  //(2,0)
+//             }
+//         }
+//         // If no pair is found that adds up to 'target', return an empty array
+//         return new int[] {};
+//     }
+// }
+
+//2.product-of-array-except-self(test case passed but time limit exceeded)
+// class Solution {
+//     public int[] productExceptSelf(int[] nums) {
+//         int[] sum=new int[nums.length];
+//         Arrays.fill(sum,1);        //sum array lements will be assigned as 1 sum=[1,1,1,1,1.....]
+//         for(int i=0;i<nums.length;i++){
+//             for(int j=0;j<nums.length;j++){
+//                 if(i!=j){
+//                     sum[i] *= nums[j];
+//                 }
+//             }
+//         }
+//         return sum;
+//     }
+// }
+
+//3.Palindrome another NoSuchMethodErrorclass Solution {
+//     public boolean isPalindrome(int x) {
+//         // If x is negative or ends with 0 (but is not 0 itself), it can't be a palindrome
+//         if (x < 0 || (x != 0 && x % 10 == 0))
+//             return false;
+
+//         int rev = 0;
+//         // Reverse half of the number until rev >= x
+//         while (x > rev) {
+//             rev = rev * 10 + x % 10;  // Append last digit of x to rev
+//             x = x / 10;               // Remove last digit from x
+//         }
+//         // Check if either the reversed half (rev) is equal to the remaining half (x)
+//         // Or, for odd length numbers, remove the middle digit of rev by rev/10 and compare
+//         return (x == rev || x == rev / 10);
+//     }
+// }
+
+//4.Roman to Integer
+// class Solution {
+//     public int romanToInt(String s) {
+//         int ans = 0, num = 0;
+//         for (int i = s.length() - 1; i >= 0; i--) {
+//             switch (s.charAt(i)) {
+//                 case 'I': num = 1; break;
+//                 case 'V': num = 5; break;
+//                 case 'X': num = 10; break;
+//                 case 'L': num = 50; break;
+//                 case 'C': num = 100; break;
+//                 case 'D': num = 500; break;
+//                 case 'M': num = 1000; break;
+//             }
+//             // Decide whether to add or subtract the current numeral's value
+//             if (4 * num < ans) //"4" is chosen because Roman numeral subtraction is defined only for specific pairs
+//                              //and the smaller numeral is always less than a quarter of the next numeral for subtraction cases.
+//                 ans -= num;
+//             else 
+//                 ans += num;
+//         }
+//         return ans;
+//     }
+//}
+
+//5.Reverse Integer
+// class Solution
+// {
+// public int reverse(int x)
+// {
+//     int result = 0;
+//     while (x != 0)
+//     {
+//         int tail = x % 10;
+//         int newResult = result * 10 + tail;
+//         if ((newResult - tail) / 10 != result)    //checks for overflow condition
+//         { return 0; }
+//         result = newResult;
+//         x = x / 10;
+//     }
+
+//     return result;
+// }
+
+// }

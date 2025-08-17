@@ -1,0 +1,75 @@
+//1. Insertion of array in sorted order
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         int a[]=new int[n];
+//         for(int i=0;i<n;i++){
+//             a[i]=sc.nextInt();
+//         }
+//         int ele=sc.nextInt();
+//         int b[]=new int[n+1];
+//         b[0]=ele;
+//         for(int i=1;i<n+1;i++){
+//             b[i]=a[i-1];
+//         }
+//         Arrays.sort(b);
+//         for(int i=0;i<n+1;i++){
+//             System.out.print(b[i]+" ");
+//         }
+//     }
+// }
+
+//2.Second largest number's count in an Arrays
+//  import java.util.*;
+//  public class Main{
+//      public static void main(String[] args){
+//          Scanner sc=new Scanner(System.in);
+//          int n=sc.nextInt();
+//          int a[]=new int[n];
+//          for(int i=0;i<n;i++){
+//              a[i]=sc.nextInt();
+//         }
+//         int count=0;
+//         Arrays.sort(a);
+//         for(int i=n-1;i>1;i--){
+//             if(a[i]!=a[i-1]){
+//                 count++;
+//                 for(int k=1;k<n;k++){
+//                 if(a[i-k]==a[i-(k+1)]){
+//                     count++;
+//                 }
+//                     else{
+//                         break;
+//                     }
+//                 }
+//                 break;
+//             }
+//         }
+//         System.out.print(count);}
+//  }
+
+//3.Sum of the largest two numbers in the Arrays
+// import java.util.*;
+//   public class Main{
+//       public static void main(String[] args){
+//           Scanner sc=new Scanner(System.in);
+//           int n=sc.nextInt();
+//           int a[]=new int[n];
+//           for(int i=0;i<n;i++){
+//               a[i]=sc.nextInt();
+//          }
+//          Arrays.sort(a);
+//          int sum=a[n-1];
+//          for(int i=n-1;i>1;i--){
+//              if(a[i]!=a[i-1]){
+//                  sum=sum+a[i-1];
+//                  break;
+//              }
+//          }
+//           System.out.print(sum);
+//       }
+                 
+             
+//   }

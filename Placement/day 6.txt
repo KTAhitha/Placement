@@ -1,0 +1,448 @@
+//1.pangram
+// import java.util.Scanner;
+// import java.util.*;
+
+// public class Main {
+//     public static void main(String[] args) {
+//         String alphabet = "abcdefghijklmnopqrstuvwxyz";
+//         int count = 0;
+        
+//         Scanner sc = new Scanner(System.in);
+//         String str = sc.nextLine();
+//         sc.close();
+        
+//         str = str.toLowerCase();
+        
+//         for (char ch = 'a'; ch <= 'z'; ch++) {
+//             boolean found = false;
+//             for (int j = 0; j < str.length(); j++) {
+//                 if (str.charAt(j) == ch) {
+//                     count++;
+//                     found = true;
+//                     break;
+//                 }
+//             }
+//         }
+           
+//         if (count == 26)
+//             System.out.println("panagram");
+        
+//         else
+//             System.out.println("not");
+    
+// }
+// }
+
+//2.Anagram
+// import java.util.*;
+// public class Main
+// {
+//     public static void main(String args[])
+//     {
+//         Scanner sc=new Scanner(System.in);
+//         System.out.println("Enter the first string");
+//         String s1=sc.nextLine();
+//         System.out.println("Enter the second string");
+//         String s2=sc.nextLine();
+       
+//         s1 = s1.toLowerCase();
+//         s2 = s2.toLowerCase();
+       
+//         char[] ch1=s1.toCharArray();
+//         char[] ch2=s2.toCharArray();
+       
+//         Arrays.sort(ch1);
+//         Arrays.sort(ch2);
+       
+//         if(Arrays.equals(ch1,ch2))
+//         {
+//             System.out.println("The strings are anagram");
+//         }
+//         else
+//         {
+//             System.out.println("The strings are not anagram");
+//         }
+//     }
+// }
+
+//3.hard and easy word count difficulty quotient
+// import java.util.Scanner;
+
+// public class Main {
+
+//     public static void main(String[] args) {
+//         Scanner inputScanner = new Scanner(System.in);
+//         String inputString = inputScanner.nextLine();
+//         int vowelCount = 0;
+//         int consonantCount = 0;
+//         String lowercaseString = inputString.toLowerCase();
+//         for (int i = 0; i < lowercaseString.length(); i++) {
+//             char ch = lowercaseString.charAt(i);
+//             if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+//                 vowelCount++;
+//             } else if (ch >= 'a' && ch <= 'z') {
+//                 consonantCount++;
+//             }
+//         }
+//         if (vowelCount > consonantCount) {
+//             System.out.println("easy");
+//         } else {
+//             System.out.println("hard");
+//         }
+//         int result = (5 * consonantCount) - (2 * vowelCount);
+//         System.out.print(result);
+
+//     }
+// }
+
+//4.Encapsulation in java code -public,private,protected(get,set)
+// import java.util.*;
+// class StudentLogin{
+//     private String regNo;
+//     private String password;
+//     public void setRegNo(String regNo){
+//         this.regNo=regNo;
+//     }
+//     public void setPassword(String password){
+//         if(password.length()>=6){
+//             this.password=password;
+//         }
+//         else{
+//             System.out.println("password");
+//             }
+//         }
+            
+//       public String getRegno()
+//       {
+//           return regNo;
+//       }
+//       public String getpassword()
+//       {
+//           return password;
+//       }
+    
+// }
+// class Main
+// {
+//     public static void main(String[] args)
+//     {
+//         Scanner sc=new Scanner(System.in);
+//         StudentLogin student=new StudentLogin();
+//         String regNo=sc.nextLine();
+//         student.setRegNo(regNo);
+//         String password=sc.nextLine();
+//         student.setPassword(password);
+//         System.out.println("Reg No : " +student);
+//         System.out.println("Password: "+student);
+        
+//     }
+// }
+
+//5.Inheritance(Single) :b->a
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         Bmw obj=new Bmw();
+//         obj.Start();
+//         System.out.print(obj.wheels);
+//     }
+// }
+// class Car{
+//     int wheels=4;
+//     public static void Start(){
+//         System.out.print("Run");
+//     }
+// }
+// class Bmw extends Car{
+    
+// }
+
+//6.Multilevel Inheritance-c->b->a
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         Audi obj=new Audi();
+//         obj.Start();
+//         System.out.print(obj.wheels);
+//         obj.Drifting();
+//         obj.Speed();
+//     }
+// }
+// class Car{
+//     int wheels=4;
+//     public static void Start(){
+//         System.out.print("Run");
+//     }
+// }
+// class Bmw extends Car{
+//     public void Drifting(){
+//         System.out.println("Nice");
+//     }
+// }
+// class Audi extends Bmw{
+//     public void Speed(){
+//         System.out.print("Good");
+//     }
+// }
+
+//7.Hierachical Inheritance-b->a and c->a
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         Bmw obj=new Bmw();
+//         obj.Start();
+//         System.out.print(obj.wheels);
+//         Audi obj1=new Audi();
+//         obj.Drifting();
+//         obj1.Speed();
+//     }
+// }
+// class Car{
+//     int wheels=4;
+//     public static void Start(){
+//         System.out.print("Run");
+//     }
+// }
+// class Bmw extends Car{
+//     public void Drifting(){
+//         System.out.println("Nice");
+//     }
+// }
+// class Audi extends Car{
+//     public void Speed(){
+//         System.out.print("Good");
+//     }
+// }
+
+//8.Multiple Inheritance-using interface and implement
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Dell ob=new Dell();
+//         ob.Storage();
+//         ob.Display();
+//     }
+// }
+// interface Laptop{
+//     abstract void Storage();
+// }interface Hp{
+//     abstract void Display();
+// }class Dell implements Laptop,Hp{
+//     public void Storage(){
+//         System.out.println("High");
+//     }
+//     public void Display(){
+//         System.out.print("Good");
+//     }
+// }
+
+//9.Hybrid Inheritance-combination of two inheritance
+// import java.util.*;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner scanner = new Scanner(System.in);
+//         C ob1=new C();
+//         D ob2=new D();
+//         ob1.Start();
+//         ob1.Drive();
+//         ob2.End();
+//         ob1.Drifting();
+// }
+// }
+// class A{
+//     public static void Start()
+//     {
+//         System.out.println("Run");
+//     }
+// }
+// class B extends A{
+//       public static void Drive()
+//     {
+//         System.out.println("Nice");
+//     }
+// }
+// class C extends B{
+//     public static void Drifting()
+//     {
+//         System.out.println("Super");
+//     }
+// }
+// class D extends A{
+//     public static void End()
+//     {
+//         System.out.println("Stop");
+//     }
+// }
+   
+//10.Abstraction-hidding of data
+// import java.util.*;
+//  public class Main{
+//      public static void main(String[] args){
+//          Dell ob=new Dell();
+//          ob.Storage();
+//          ob.Display();
+//      }
+//  }
+//  interface Laptop{
+//      abstract void Storage();
+//      abstract void Display();
+//  }class Dell implements Laptop{
+//      public void Storage(){
+//          System.out.println("High");
+//      }
+//      public void Display(){
+//          System.out.print("Good");
+//      }
+//  }
+
+//11.Method overloading-same name but have different parameter
+// import java.util.*;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner scanner = new Scanner(System.in);
+//         C ob=new C();
+//         ob.Add(2,3);
+//         ob.Add(2.0,5.1);
+//         ob.Add(2.456,6.4321);
+// }
+// }
+// class C{
+//     public static void Add(int a,int b)
+//     {
+//         System.out.println(a+b);
+//     }
+//     public static void Add(double a,double b)
+//     {
+//         System.out.println(a+b);
+//     }
+//     public static void Add(float a,float b)
+//     {
+//         System.out.println(a+b);
+//     }
+// }
+
+
+//12.Method Overriding
+// import java.util.*;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner scanner = new Scanner(System.in);
+//         C ob=new C();
+//         B ob1=new B();
+//         ob1.Sub();
+//         ob.Add();
+//         ob1.Add();
+        
+// }
+// }
+// class C{
+//     public void Add()
+//     {
+//         System.out.println("addition");
+//     }
+// }
+// class B extends C{
+//     public void Sub(){
+//          System.out.println("subraction");
+//     }
+//     @Override
+//     public void Add(){
+//          System.out.println("addddd");
+//     }
+// }
+
+//13.Abundant and Perfect number i/p->n=12=>1+2+3+4+6=>16 sum of factors>n(16>12)yes-abundant (sum of factor=n)=>perfect number
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         int sum=0;
+//         for(int i=1;i<n;i++){
+//             if(n%i==0){
+//                 sum=sum+i;
+//             }
+//         }
+//         if(sum>n){
+//             System.out.print("Abundant Number");
+//         }
+//         else if(sum==n){
+//             System.out.print("Perfect Number");
+//         }
+//         else{
+//             System.out.print("Not");
+//         }
+//     }
+// }
+
+//14.Tail recursion(5 4 3 2 1)
+// import java.util.*;
+// class Main{
+//     public static void fun(int n){
+//         if(n>0){
+//         System.out.print(n+" ");
+//         fun(n-1);
+//     }}
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         fun(n);
+//     }
+// }
+
+//15.Head recursion(1 2 3 4 5)
+// import java.util.*;
+// class Main{
+//     public static void fun(int n){
+//         if(n>0){
+//             fun(n-1);
+//         System.out.print(n+" ");
+//     }}
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         fun(n);
+//     }
+// }
+
+//16.Nested recursion
+// import java.util.*;
+// class Main{
+//     public static int fun(int n){
+//         if(n>100){
+//         return n-10;
+//     }
+//         return fun(fun(n+11));
+//     }
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         System.out.print(fun(n));
+//     }
+// }
+
+//17.Zoho question-96,i-7 (find the output)
+// class Main {
+//     static int i=0;
+//      static int fun(int a){
+//          i++;
+//          if(a>99)
+//          {
+//               return a-12;
+//          }
+//              return fun(fun(a+25));
+//      }
+//      public static void main(String[] args) {
+//         System.out.println(fun(69));
+//         System.out.println(i);
+//     }
+
+// }
+
+
+
+
+

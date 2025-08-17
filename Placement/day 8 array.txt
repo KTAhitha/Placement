@@ -1,0 +1,194 @@
+//1.For loop in arraylist
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         ArrayList<String> list=new ArrayList<String>();
+//         list.add("Apple");
+//         list.add("Banana");
+//         list.add("Orange");
+//          for(String i:list){      //1st method
+//             System.out.println(i);
+//          }
+//         for(int i=0;i<list.size();i++){           //2nd method
+//             System.out.println(list.get(i));
+//         }
+//     }
+// }
+
+//2.iterator without using for loop
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         ArrayList<String> list=new ArrayList<String>();
+//         list.add("Apple");
+//         list.add("Banana");
+//         list.add("Orange");
+//         Iterator<String> it=list.iterator();
+//         while(it.hasNext()){
+//             System.out.print(it.next());
+//         }
+//     }
+// }
+
+//3.Set for loop
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         HashSet<String> set=new HashSet<String>();
+//         set.add("A");
+//         set.add("B");
+//         set.add("A");  //does not print this A becoz set does not allow duplicates
+//         Iterator<String> it=set.iterator();
+//         while(it.hasNext()){
+//             System.out.print(it.next());
+//         }
+//     }
+// }
+
+//4.Stack using for loop    (push,pop,peek)
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Stack<String> stack=new Stack<String>();
+//         stack.push("Apple");
+//         stack.push("Banana");
+//         stack.push("Orange");
+//          System.out.println(stack.peek()); //top element
+//         while(!stack.isEmpty()){
+//             System.out.println(stack.pop());
+//         }
+//     }
+// }
+
+//5.Priority Queue
+// import java.util.*;
+//  public class Main{
+//      public static void main(String[] args){
+//          PriorityQueue<Integer> pq=new PriorityQueue<Integer>();
+//          pq.add(30);   //although we give in unsorted order
+//          pq.add(10);
+//          pq.add(20);
+//          while(!pq.isEmpty()){
+//              System.out.println(pq.poll());  // the ouput will be in sorted order becz of the priority  op-> 10 20 30
+//          }
+//      }
+//  }
+ 
+ //6. HashMap using (string integer)-map
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         HashMap<String,Integer> map=new HashMap<String,Integer>();
+//         map.put("Math",90);
+//         map.put("English",80);         //this also prints in the sorted form
+//         for(String key:map.keySet()){
+//             System.out.println(key+":"+map.get(key));
+//         }
+//     }
+// }
+
+//7.when divisible by 3 print fizz and when divisible by 5 print buzz and if both print fizz buzz
+// import java.util.*;
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         List<String> r=new ArrayList<>();
+//         for(int i=1;i<n;i++){
+//             if(i%3==0 && i%5==0){
+//                 r.add("FizzBuzz");
+//             }else if(i%3==0){
+//                 r.add("Fizz");
+//             }else if(i%5==0){
+//                 r.add("Buzz");
+//             }else{
+//                 r.add(Integer.toString(i));
+//             }
+//         }
+//         for(int i=0;i<r.size();i++){           
+//             System.out.println(r.get(i));
+//          }
+//     }
+// }
+
+//                                   DSA-Linear(array) and Non Linear
+//Linked List-collection of node(data and address)
+// -Insertion
+// -Deletion
+// -Searching
+
+// 1.hackerrank-linkedlist insert at end 
+// import java.io.*;
+// import java.util.*;
+
+// class Node{
+//     int data;
+//     Node next;
+//     public Node(int data){
+//         this.data=data;
+//         this.next=null;
+//     }
+// }
+
+// class LinkedList{
+//     Node head;
+//     public void insertAtEnd(int data){
+//         Node nn=new Node(data);
+//         if(head==null){
+//             head=nn;
+//             return;
+//         }
+//         Node current=head;
+//         while(current.next!=null){
+//             current=current.next;
+//         }
+//         current.next=nn;
+//     }
+
+// public void printList(){
+//     Node current=head;
+//     while(current!=null){
+//         System.out.print(current.data+" ");
+//         current=current.next;
+//     }
+// }
+// }
+// public class Main{
+//     public static void main(String[] args){
+//         Scanner sc=new Scanner(System.in);
+//         int n=sc.nextInt();
+//         LinkedList l=new LinkedList();
+//         for(int i=0;i<n;i++)
+//         {
+//             int id=sc.nextInt();
+//             l.insertAtEnd(id);
+//         }
+//         l.printList();
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
